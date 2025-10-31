@@ -1,0 +1,24 @@
+# Core dependencies
+streamlit
+opencv-python
+numpy
+
+# Audio processing
+ffmpeg-python
+imageio-ffmpeg  # Includes FFmpeg binaries
+
+# Whisper for transcription
+openai-whisper
+
+# Embeddings
+sentence-transformers
+torch
+
+# Vector database
+qdrant-client
+
+# LLM
+openai
+
+# Environment variables
+python-dotenv
