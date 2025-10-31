@@ -1,8 +1,11 @@
-# 🎥 Video RAG Assistant
+# Video RAG Assistant
 
 A Streamlit application that enables intelligent question-answering over video content using Retrieval-Augmented Generation (RAG).
 
-## 🚀 Quick Start
+# Demo
+https://github.com/user-attachments/assets/c0981383-5916-4f52-b9d3-9bddf3e2312b
+
+## Quick Start
 
 ```bash
 # Clone the repository
@@ -19,7 +22,7 @@ copy .env.example .env
 streamlit run app.py
 ```
 
-## ✨ Features
+## Features
 
 - **Video Upload & Playback** - Upload MP4/AVI/MOV files and watch directly in the app
 - **Audio Extraction** - FFmpeg-based audio extraction
@@ -30,7 +33,7 @@ streamlit run app.py
 - **Progress Tracking** - Visual feedback during 5-step processing
 - **Index Status** - Sidebar showing segment count and details
 
-## 📦 Installation
+## Installation
 
 ### Option 1: Using Conda (Recommended)
 
@@ -65,7 +68,7 @@ pip install -r requirements.txt
 
 **Note:** Always activate your environment before running the application!
 
-## ⚙️ Configuration
+## Configuration
 
 The application uses environment variables for configuration. Copy `.env.example` to `.env`:
 
@@ -89,7 +92,7 @@ LLM_MODEL=meta-llama/llama-3.2-3b-instruct:free
 TOP_K_RESULTS=5                 # Number of segments to retrieve
 ```
 
-## 📖 Usage
+## Usage
 
 1. **Start the Application**
    ```bash
